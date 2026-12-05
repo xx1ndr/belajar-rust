@@ -1,0 +1,6 @@
+[package]
+name = "bab-03-1-variabel"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]

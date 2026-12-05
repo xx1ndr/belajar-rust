@@ -1,0 +1,8 @@
+[workspace]
+resolver = "3"
+members = [
+    "bab-01-hello", "bab-02-variabel", "bab-03-1-variabel", "bab-03-2-variabel", "bab-03-3-function", "bab-03-4-comment", "bab-03-5-control-flow",
+]
+
+[workspace.package]
+edition = "2024"
