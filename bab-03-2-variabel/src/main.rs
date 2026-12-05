@@ -1,7 +1,8 @@
 use std::io;
 
+// table array
 fn main() {
-    let a = [1,2,3,4,5];// table array
+    let a = [1,2,3,4,5];
 
     println!("Please enter an array index.");
 
@@ -18,5 +19,6 @@ fn main() {
 
     let element = a[index];
 
-    println!("The value of the element at index {index} is: {element}");// sama saja seperti bab 2 bedanya ini mencari tabel array
+// sama saja seperti bab 2 bedanya ini mencari tabel array
+    println!("The value of the element at index {index} is: {element}");
 }

@@ -1,0 +1,6 @@
+[package]
+name = "bab-05-structur"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]

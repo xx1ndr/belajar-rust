@@ -34,6 +34,14 @@ name = "bab-03-5-control-flow"
 version = "0.1.0"
 
 [[package]]
+name = "bab-04-ownership"
+version = "0.1.0"
+
+[[package]]
+name = "bab-05-structur"
+version = "0.1.0"
+
+[[package]]
 name = "cfg-if"
 version = "1.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"

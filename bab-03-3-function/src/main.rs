@@ -1,3 +1,4 @@
+// nialai yang akan di panggil
 fn main() {
     print_labeled_meansurement(5, 'h');
 }
